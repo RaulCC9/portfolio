@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projetos | Raul Santana</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="index.html" data-en="Raul Santana"><span class="mono" aria-hidden="true">RS</span><span>Raul Santana</span></a>
+  <nav id="nav" aria-label="Principal"><a href="index.html" data-en="Home">Início</a><a href="sobre.html" data-en="About">Sobre</a><a href="projetos.html" aria-current="page" data-en="Projects">Projetos</a><a href="contato.html" data-en="Contact">Contato</a></nav>
+  <div class="tools">
+   <button id="lang" type="button">English</button>
+   <button id="theme" type="button" data-en="Change theme">Mudar tema</button>
+   <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+<section id="projetos">
+  <div class="head">
+   <h1 data-en="Projects">Projetos</h1>
+  </div>
+  <div class="grid">
+   <article class="stack">
+    <p class="label" data-en="Security">Segurança</p>
+    <h2 data-en="Cofre Seguro (Secure Vault)">Cofre Seguro</h2>
+    <p class="muted" data-en="A password bank that stores passwords, with an AI agent that analyzes them inside the system.">Um banco de senhas que armazena as senhas, com um agente de IA que as analisa dentro do sistema.</p>
+    <ul class="tags"><li>Python</li><li data-en="AI agent">Agente de IA</li><li>GitHub</li></ul>
+   </article>
+   <article class="stack">
+    <p class="label" data-en="Technology">Tecnologia</p>
+    <h2>Praça &amp; prosa</h2>
+    <p class="muted" data-en="A device with Arduino and sensors that tells stories about Parque das Graças to encourage conversation.">Dispositivo com Arduino e sensores que conta histórias do Parque das Graças para incentivar conversas.</p>
+    <ul class="tags"><li>Arduino</li><li data-en="Sensors">Sensores</li></ul>
+   </article>
+  </div>
+ </section>
+</main>
+<footer class="wrap">© <span id="year"></span> <span>Raul Santana</span></footer>
+<script src="script.js"></script>
+</body>
+</html>
